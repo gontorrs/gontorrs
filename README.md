@@ -5,7 +5,7 @@ Graduated Universidad Francisco de Vitoria · Now studying the Advanced Master o
 
 My goal is to do AI research inside industry: safe and reliable reinforcement learning, autonomous agents that plan, act and verify their own work, and turning that research into systems people actually use. From September 2027 I am looking for Research Engineer and AI research roles in Europe.
 
-**Portfolio:** [gontorras.cloud](https://gontorras.cloud) · [source](https://github.com/gontorrs/portfolio)
+**Portfolio:** [gontorras.cloud](https://gontorras.cloud)
 
 ---
 
